@@ -1,0 +1,72 @@
+export const chambre = [
+    {
+        id: 1,
+        numero: '001',
+        detaile: 'Premier étage, une chambre avec douche et WC ',
+        color: 'red',
+        icon: 'lock-closed',
+    },
+    {
+        id: 2,
+        numero: '002',
+        detaile: 'Premier étage, une chambre avec douche et WC ',
+        color: '#2E7D85',
+        icon: 'lock-open',
+    },
+    {
+        id: 3,
+        numero: '003',
+        detaile: 'Premier étage, une chambre avec douche et WC ',
+        color: 'red',
+        icon: 'lock-closed',
+    },
+    {
+        id: 4,
+        numero: '004',
+        detaile: 'Premier étage, une chambre avec douche et WC ',
+        color: '#2E7D85',
+        icon: 'lock-open',
+    },
+    {
+        id: 5,
+        numero: '005',
+        detaile: 'Premier étage, une chambre avec douche et WC ',
+        color: 'red',
+        icon: 'lock-closed',
+    },
+    {
+        id: 6,
+        numero: '006',
+        detaile: 'Premier étage, une chambre avec douche et WC ',
+        color: 'red',
+        icon: 'lock-closed',
+    },
+    {
+        id: 7,
+        numero: '007',
+        detaile: 'Premier étage, une chambre avec douche et WC ',
+        color: '#2E7D85',
+        icon: 'lock-open',
+    },
+    {
+        id: 8,
+        numero: '008',
+        detaile: 'Premier étage, une chambre avec douche et WC ',
+        color: 'red',
+        icon: 'lock-closed',
+    },
+    {
+        id: 9,
+        numero: '009',
+        detaile: 'Premier étage, une chambre avec douche et WC ',
+        color: '#2E7D85',
+        icon: 'lock-open',
+    },
+    {
+        id: 10,
+        numero: '010',
+        detaile: 'Deuxiéme étage, une chambre avec douche et WC ',
+        color: 'red',
+        icon: 'lock-closed',
+    }
+]
